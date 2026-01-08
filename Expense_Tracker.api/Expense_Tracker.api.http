@@ -1,0 +1,67 @@
+GET http://localhost:5249/expense/
+
+
+###
+GET http://localhost:5249/expense/1 
+
+###
+POST http://localhost:5249/expense/
+Content-Type: application/json
+
+{
+  "expenseName": "Mcdo",
+  "expenseAmount": 150.75,
+  "expenseDate": "2024-06-12",
+  "categoryId": 1,
+  "expenseDescription": "Lunch with friends"
+}
+
+###
+PUT http://localhost:5249/expense/1
+Content-Type: application/json
+
+{
+  "expenseName": "Jolibee",
+  "expenseAmount": 200,
+  "expenseDate": "2024-06-12",
+  "categoryId": 1,
+  "expenseDescription": "Jolly Hotdog - 100, Burger Steak - 100"
+}
+
+###
+DELETE http://localhost:5249/expense/1
+
+###
+GET http://localhost:5249/category/
+
+###
+GET http://localhost:5249/category/1
+
+
+###
+GET http://localhost:5249/income/
+
+###
+GET http://localhost:5249/income/1
+
+###
+POST http://localhost:5249/income/
+Content-Type: application/json
+
+{
+  "source": "Salary June",
+  "amount": 10000.00,
+  "incomeDate": "2024-06-10"
+}
+
+###
+PUT http://localhost:5249/income/1
+Content-Type: application/json
+{
+  "source": "Salary",
+  "amount": 1500.00,
+  "incomeDate": "2024-06-05"
+}
+
+###
+DELETE http://localhost:5249/income/1
